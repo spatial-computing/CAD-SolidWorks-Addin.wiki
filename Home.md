@@ -8,10 +8,10 @@ Without the use of Solidworks SDK
     * Activate Make Assembly-Com Visible 
 [[Images/Make_Com_Visible.png]]
   * Enable Register for COM Interop
-[[Images/Register_COM_Interlop.png]]
+[[Images/Register_COM_Interlop2.png]]
 * Build project
 * Register generated DLL using RegASM.exe in .NETFramework folder
-[[Images/CMD_Command.png]]
+[[Images/CMD_Command2.png]]
 * Change Debug to point Solidworks installation
-[[Images/Build_Settings.png]]
+[[Images/Build_Settings2.png]]
 
